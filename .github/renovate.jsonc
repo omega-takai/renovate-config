@@ -1,0 +1,7 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  // このリポジトリ自身の設定（GitHub Actions のダイジェスト更新などを管理）
+  "extends": [
+    "github>omega-takai/renovate-config"
+  ]
+}
